@@ -30,7 +30,7 @@ _12 month_
 
 _12 month_
 
-5. Attracting developers of digital values (applications, content, games, and so on).
+**5.** Attracting developers of digital values (applications, content, games, and so on).
 
 _12 month_
 
