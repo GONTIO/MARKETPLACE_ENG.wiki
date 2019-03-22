@@ -47,3 +47,17 @@ Mining of such systems should be provided only by super-trusted nodes and a sepa
 **Adaptability of consensus:**
 
 A shop owner who is not worried about his anonymity, blocking and moderation of goods, who wants to use only the advantages of no system commissions and cryptocurrency calculations for international trade on smart contracts, should be able to separate his shop (s) into a separate private blockchain.
+
+**Integrity mining**
+
+**_Integrity mining_** is the ALTGAS platform concept for implementing Oracle state integrity and the generation stage of virtual machines. Those, until the moment when conventional mining of PoW or PoS can be started and transactions begin. Mining integrity is real physical mining.
+
+_**MC**_ is a system for confirming the integrity of all objects of the Oracle and, generated on the basis of the Oracle, VM virtual machines. Including VM storage system and their certification.
+
+**Motivation**
+
+Any service in ALTGAS begins with the creation of a system of knowledge and related meanings. All new meanings are injected into Oracle. Oracle is a global static state for all services. It must be “atomically integral”, otherwise the further evolution of Blockchain chains will not correspond to the initial state. Any appearance of a new VM virtual machine must comply with the rules of global atomic integrity.
+
+**Mining Oracle integrity**
+
+An oracle consists of an arbitrary number of planes with meanings. Including the "content planes". The entire set of planes forms a spatial "Cube".
