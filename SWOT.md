@@ -31,3 +31,5 @@
 - Too comlex monetization system 
 - Rejection of fair monetization system by old school business models
 - Not enough money for promoting for regular users 
+- Someone will develop new decision
+- One of the existing competitors will resolve their issues 
