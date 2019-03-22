@@ -1,4 +1,4 @@
-As part of the GONT concept, digital goods must be placed inside virtual container machines that are launched through the conclusion and execution of the GESC. Such containers we will call **GEC**.
+As part of the GONT concept, digital goods must be placed inside virtual container machines that are launched through the conclusion and execution of the [GESC](https://github.com/GONTIO/MARKETPLACE_ENG/wiki/GESC-&-GEP). Such containers we will call **GEC**.
 
 **GEC** defines the rules of interaction (connection) of the container to the smart contracts, input and output interfaces, the creation, placement and use of digital value.
 
