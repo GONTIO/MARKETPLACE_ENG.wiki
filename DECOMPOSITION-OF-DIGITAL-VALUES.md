@@ -67,6 +67,7 @@ Not micro-ideas (VarGas), but value chains (Value Chains) are sold in the final 
 **Valuechain assembly example**
 
 ![](https://pp.userapi.com/c846018/v846018626/1ccbf4/W27ydnZp7wQ.jpg)
+
 Providers of ideas in Oracle are millions of ordinary users.
 
 **The container guarantees the historical integrity of the Oracle**
