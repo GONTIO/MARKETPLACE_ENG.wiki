@@ -16,6 +16,8 @@ GONT combines Amazon and Alibaba products, youdo and freelance services, program
 
 Thanks to the **technology of energy smart contracts GESC**, digital goods and services can not only be bought, but also rented, paying only for their actual use.
 
+**GESC** is a smart contract for using a virtual machine with a digital product contained inside. A smart contract tracks the use of digital value through the work of a virtual machine, which serves as a protective and interface container. Thanks to the smart contract the buyer and the seller understand the cost of using a digital product in advance and the pricing becomes transparent (it is clear how much is used to cover the cost of energy needed to run a virtual machine with digital value, and how much is the seller’s royalties). Based on the AltGas decentralized service gas theory.
+
 Renting digital goods means that you can, for example, buy a musical composition “for keeps” and be able to listen to it for free at any time. Also you can rent it, but rent means “just for one time”. Thanks to GONT, this feature is applicable to any digital goods and services! Due to this approach, you can embed GONT digital goods into your services. For example, in order to build online storefronts and publish the content of other users there through GESC technology, monetize traffic to the site through advertising and share this income with the owners of the used digital goods.
 
 **The** exchange **protocol** between virtual machines of digital goods **GEP** allows you to combine digital goods and services in a chain of new values within the platform, creating new products from them. Owners of goods and services used in the chain are remunerated during monetization.
