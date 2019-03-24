@@ -46,4 +46,56 @@ The value chain is an instant marketing research that uses questionnaires from m
 
 Value chain is a system of semantic search by video content, marked up by semantic blocks by millions of users (each used in the search is a digital time stamp with its own reward).
 
-**The GVEC Gont Value Energy Chain** is a chain of digital values ​​that makes up a more complex digital value (of a higher order) placed in a virtual machine that is an energy container that protects the chain and calculates a reward for each owner of the digital value used in the chain through the energy costs of its launch.
+**"Content Container"**
+
+**_Why do you need a container and how we build it?_**
+
+In the concept of GONT, content is created in a decentralized way using a huge amount of “micro-contributions” from different people. Therefore, we need a specialized module for interfacing with the blockchain (or for working in the quality emulation mode of the blockchain).
+
+**The functionality of this container:**
+
+- Counting and fixing the rating of all participants and micro-values.
+- Introduction of the standard cost of any work.
+- Possibility (optional) of connecting to crypto-systems.
+- Maintain virtual super secure user wallets.
+- Create value chains for sale.
+
+**Container creates value chain**
+
+Not micro-ideas (VarGas), but value chains (Value Chains) are sold in the final form. Value Chains are assembled by the functionality of the container initiated by those or other micro-services.
+
+**Valuechain assembly example**
+
+![](https://pp.userapi.com/c846018/v846018626/1ccbf4/W27ydnZp7wQ.jpg)
+Providers of ideas in Oracle are millions of ordinary users.
+
+**The container guarantees the historical integrity of the Oracle**
+
+Users add new meanings to Oracle with the goal of getting a well-deserved reward. Therefore, the integrity of the Oracle, assigned to each user, has a significant priority.
+
+The container also guarantees the possibility of restoring a damaged Oracle at any time. The fundamental value of the container is to protect the values (digitized ideas) of users.
+
+**Container for implementing anti-spam strategies**
+
+All content services are subject to spam attacks. Since in our system everything is based on _VarGas_ (including fixation of property rights through the generation of private virtual machines), and _VarGas_ always has a real cost, then spamming of the system will require the generation of _VarGas_ and cash flow. This is the first echelon of defense against spam.
+
+**ALTERNATIVE OR VARIATIVE GAS**
+
+_**What is VarGas?**_
+
+Formally, **VarGas** is a continuous software fork technology that affects only the continuous improvement of VM functionality. The frequency of new forks is unlimited.
+
+**VM** is a container from a variety of automatically generated micro-VM machines. But “from the point of view of Blockchain” is one single VM with high performance.
+
+- VarGas technology is applicable for any Blockchain with a VM (Ethereum, Neo, Waves) virtual machine.
+- VarGas technology is created for efficient earnings on the "TxFee" model and not on the process of PoW mining (that is on transactions and not on the classic mining of blocks) for miners. And also for earnings on creation of alternative gas for other participants.
+- VarGas technology serves to gradually move to a hardware consensus. In particular, the technology of transfer of the virtual machines of Blockchain to "iron".
+- VarGas technology is applicable to the implementation of "Energy StableCoin".
+
+VarGas provides a fundamental basis for the "energy equivalent of a coin" as the basis for balanced emissions. The implementation of StableCoin is possible only in the case of the launch of real mass services on Blockchain. This will lead to a significant "burning" of VarGas and the economy based on the cost of energy will work. One of these services is alternative (semantic) search (AL SEARCH).
+
+- VarGas technology is applicable to the implementation of "private property on Blockchain" and "digital twins".
+
+All these advantages became possible after the implementation of the main innovative functionality: _**the transition to Multi-VM.**_
+
+From an economic point of view VarGas is a new way to sell computing. VarGas is one of the development directions of the already popular _"Fog Computing"_ in the crypto-world.
