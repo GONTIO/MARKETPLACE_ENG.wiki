@@ -94,7 +94,3 @@ _**The economic business model and the ROI model of investors are based on the s
 However, Sellers can use the amateur services of the same miners as themselves, or they can mine inside the platform of their store on their own.
 
 Any other member of the platform can become a Professional Services provider by purchasing the desired GEC steak from the platform. In fact, Professional service is a digital product just like any other.
-
-Thank you for attention! Good luck!
-CEO GONT,
-Ilya Timoshin
