@@ -37,7 +37,7 @@ It is obvious that the analysis of centralized and decentralized solutions in th
 - Decentralized environment for placing and selling-buying any goods
 - No commission
 - Ensuring sufficient anonymity of sellers-buyers
-- Professional independent mining solutions inside the store platform (Speed)
+- Professional independent [mining](https://github.com/GONTIO/MARKETPLACE_ENG/wiki/MINING) solutions inside the store platform (Speed)
 - Integration of digital products and services rental mechanisms (Amazon integration with App.store)
 - Integration of the mechanisms of composition and decomposition of digital values ​​within the platform
 
